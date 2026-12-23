@@ -19,11 +19,14 @@
 
 اختر صورة لحسابك، أو جهّز بنرًا لقناتك، أو عيّن خلفية لهاتفك. ابحث بالموضوع واللون، احفظ صورك المفضّلة على الجهاز، واقصص الصورة قبل تنزيلها أو مشاركتها. يمكنك اختيار العربية أو الإنجليزية داخل التطبيق.
 
-افتح أي بنر أو أفاتار واضغط **معاينة الملف الشخصي**. جرّب اسمك، وبدّل بين تيك توك وفيسبوك وX لمشاهدة موضع الصورة فوق الغلاف. احفظ الرمزية المربّعة والبنر كلًا على حدة. الأسماء والأرقام في النموذج تجريبية وقد يختلف موضع الصور على جهازك.
+من قسم **تنسيقات الحساب** في الرئيسية، اضغط سهم التنزيل على البطاقة لحفظ البنر والرمزية معًا بمقاس المنصة الظاهرة. افتح البطاقة لتجربة اسمك، أو تغيير الرمزية والبنر، أو اختيار تيك توك وفيسبوك وX. اختر **تحميل الاثنين معًا** لحفظ اختيارك أو نزّل كل صورة على حدة. المعاينة تقريبية.
 
-[جرّب المعاينة في المتصفح](https://awj.stackova.workers.dev/image/last-ronin/?profile=tiktok)
+يحفظ أندرويد 10 وأحدث الصورتين في مجلد `Pictures/AWJ`. يطلب أندرويد 7 إلى 9 اختيار مجلد للملفّين. يتيح [قسم التنسيقات في الموقع](https://awj.stackova.workers.dev/?view=sets) تنزيل الصورتين في ملف ZIP واحد.
 
-![مقارنة المعاينات على موقع أوج](media/profile-comparison-ar.png)
+<p align="center">
+  <img src="media/sets-ar.png" width="35%" alt="تنسيقات الحساب في الرئيسية">
+  <img src="media/profile-ar.png" width="35%" alt="المعاينة وتحميل الاثنين معًا">
+</p>
 
 اختر **تحميل** واعرض الصورة بحجمها الأصلي أو بمقاس غلاف فيسبوك أو X أو بنر تيك توك أو منشور عمودي. يمكنك ضبط القص قبل الحفظ. تصفح [بنرات تيك توك](https://awj.stackova.workers.dev/?section=tiktok#explore) أو [بنرات فيسبوك](https://awj.stackova.workers.dev/?section=facebook#explore) على الموقع.
 
@@ -39,7 +42,9 @@
 
 Find an avatar, make a banner for your channel, or choose a wallpaper for your phone. Search by subject and color, save favorites on your device, and crop an image before downloading or sharing it. Switch between English and Arabic in the app.
 
-Open a banner or avatar and tap **Profile preview**. Try your display name, compare TikTok, Facebook and X, and save the square avatar and banner as separate images. Names and counts are examples. Photo placement may vary across devices. [Try a preview in your browser](https://awj.stackova.workers.dev/image/last-ronin/?profile=facebook&lang=en).
+Open **Profile sets** on the home screen. Tap the download arrow on a card to save both images for the platform shown. Tap the card to change your picture or banner, try a display name, and compare TikTok, Facebook and X. Previews are approximate. Save the pair together or download each image separately.
+
+Android 10 and later save the two images to `Pictures/AWJ`. On Android 7 to 9, choose a folder once per pair. [Profile sets on the web](https://awj.stackova.workers.dev/?view=sets&lang=en) lets you download the two JPEGs in one ZIP file.
 
 Tap **Download** to preview the original, a Facebook cover, an X header, a horizontal TikTok banner or a vertical post. Adjust the crop before saving. Browse [TikTok banners](https://awj.stackova.workers.dev/?section=tiktok&lang=en#explore) or [Facebook covers](https://awj.stackova.workers.dev/?section=facebook&lang=en#explore) on the web.
 
@@ -50,19 +55,15 @@ The starter gallery includes 21 images available offline. New images require an 
 [Privacy policy](https://awj.stackova.workers.dev/privacy/?lang=en) · [Support](mailto:stackova7@gmail.com)
 
 <p align="center">
-  <img src="media/browse-ar.jpg" width="30%" alt="تصفّح أوج بالعربية">
+  <img src="media/sets-en.png" width="30%" alt="Profile sets on the AWJ home screen">
   <img src="media/download-ar.png" width="30%" alt="اختيار مقاس التحميل">
-  <img src="media/browse-en.jpg" width="30%" alt="Browse AWJ in English">
+  <img src="media/profile-en.png" width="30%" alt="Preview and save both images">
 </p>
 <p align="center">
   <img src="media/editor.jpg" width="30%" alt="Image editor">
   <img src="media/download-en.png" width="30%" alt="Choose a download size">
 </p>
 
-<p align="center">
-  <img src="media/profile-ar.png" width="35%" alt="معاينة الملف الشخصي">
-  <img src="media/profile-en.png" width="35%" alt="Profile preview">
-</p>
 
 ---
 
